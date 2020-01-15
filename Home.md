@@ -3,13 +3,13 @@
 ## How to modify source code.
 
 #### Create a new page.
-- Link ( document ).
+- [Link ( document )](https://github.com/hwakman/Spring-xampp-kit/wiki/(-Source-code-)-new-page).
 
 #### Basic function.
-- Link ( document ).
+- [Link ( document )](https://github.com/hwakman/Spring-xampp-kit/wiki/(-Source-code-)-basic-function).
 
 #### Database management.
-- Link ( document ).
+- [Link ( document )](https://github.com/hwakman/Spring-xampp-kit/wiki/(-Source-code-)-database).
 
 ## Environment tools
 
