@@ -2,19 +2,19 @@
 
 ## How to modify source code.
 
-#### Create a new page.
+#### #1 Create a new page.
 - [Link ( document )](https://github.com/hwakman/Spring-xampp-kit/wiki/(-Source-code-)-new-page).
 
-#### Basic function.
+#### #2 Basic function.
 - [Link ( document )](https://github.com/hwakman/Spring-xampp-kit/wiki/(-Source-code-)-basic-function).
 
-#### Database management.
+#### #3 Database management.
 - [Link ( document )](https://github.com/hwakman/Spring-xampp-kit/wiki/(-Source-code-)-database).
 
 ## Environment tools
 
-#### GIT
+#### #1 GIT
 - [Link ( document )](https://github.com/hwakman/Spring-xampp-kit/wiki/(-ENV-tools-)-Git).
 
-#### Pull request
+#### #2 Pull request
 - [Link ( document )](https://github.com/hwakman/Spring-xampp-kit/wiki/(-ENV-tools-)-Pull-request).
